@@ -267,3 +267,5 @@ export class PubSubAdapter extends ClusterAdapterWithHeartbeat {
     }
   }
 }
+
+export { Emitter } from "./emitter";
